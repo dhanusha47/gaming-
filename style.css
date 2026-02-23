@@ -1,0 +1,123 @@
+body {
+    background-color: #0d0d0d; /* Dark background for a gaming vibe */
+    color: #00ff00; /* Neon green text for a gaming aesthetic */
+    font-family: 'Press Start 2P', monospace; /* Retro gaming font */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 50px;
+    border: 2px solid #00ff00; /* Neon green border */
+    margin: 50px auto;
+    width: 80%;
+    background: linear-gradient(to bottom, #0d0d0d, #1a1a1a);
+    box-shadow: 0 0 20px #00ff00; /* Neon glow effect */
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00; /* Neon glow for the title */
+}
+
+p {
+    font-size: 1.2em;
+    text-shadow: 0 0 5px #00ff00; /* Subtle glow for text */
+}
+
+button {
+    background-color: #00ff00;
+    color: #0d0d0d;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00; /* Glowing button */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #00ff00, 0 0 40px #00ff00; /* Intense glow on hover */
+}body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: #1a1a1a;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #00ffcc;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #141e30, #243b55);
+}
+
+.hero button {
+    background-color: #00ffcc;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero button:hover {
+    background-color: #00ccaa;
+}
+
+/* Games Section */
+.games {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.game-card {
+    background-color: #1a1a1a;
+    margin: 15px auto;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.game-card:hover {
+    background-color: #292929;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
